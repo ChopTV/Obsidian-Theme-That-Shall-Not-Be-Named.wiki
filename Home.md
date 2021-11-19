@@ -6,8 +6,9 @@ Right now there isn't a lot to document. I have a color palette picked out for t
 
 ### Current Next Steps
 * ~~Name all of the colors~~
-* Get the colors into variable form
-* Working out which colors of the Obsidian theme to map each color to
+* ~~Get the colors into variable form~~
+* Working out which colors of the Obsidian theme to map each color to - in progress
+* Update html color reference to reflect recent changes to the palette
 
 ***
 
