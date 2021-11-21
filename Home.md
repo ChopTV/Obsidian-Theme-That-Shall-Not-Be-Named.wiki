@@ -26,3 +26,9 @@ The foundation of the color scheme for the theme is complete and available as a 
 
 ### Modular Process
 My current plan is to do each partial update as a snippet I can toggle on and off and then once I like it, merge the feature into the full theme template.
+
+### Completed Modules
+* Base Color Scheme
+* Headings
+* Graph View
+* Fonts
