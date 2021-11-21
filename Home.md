@@ -11,14 +11,15 @@ Right now there isn't a lot to document. I have a color palette picked out for t
 * ~~Update html color reference to reflect recent changes to the palette~~
 * ~~Customize the formatting colors for Headings~~
 * ~~Added Headings snippet~~
+* ~~Customize some of the text formatting colors - headings, bold, italics, etc.~~
+* ~~First merge of a snippet into the main obdisian.css file.~~
+* ~~New snippet to customize the color scheme of the graph view to provide higher contrast and remove what is left of the default colors.~~
+* ~~Merge Graph snippet into main obsidian.css~~
 
 The foundation of the color scheme for the theme is complete and available as a snippet. Now it's about fine tuning some things that aren't a part of the default dark theme.
 
 ### Current Next Steps
-* Customize some of the text formatting colors - headings, bold, italics, etc.
-* First merge of a snippet into the main obdisian.css file.
-* New snippet to customize the color scheme of the graph view to provide higher contrast and remove what is left of the default colors.
-* Merge Graph snippet into main obsidian.css
+
 * Start fine tuning UI elements - check boxes, toggles, etc. To be further defined when we reach this step.
 
 ***
