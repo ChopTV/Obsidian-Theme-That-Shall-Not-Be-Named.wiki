@@ -20,7 +20,9 @@ The foundation of the color scheme for the theme is complete and available as a 
 
 ### Current Next Steps
 
-* Start fine tuning UI elements - check boxes, toggles, etc. To be further defined when we reach this step.
+* Fine tuning UI elements 
+
+[See Roadmap](https://github.com/ChopTV/Obsidian-Theme-That-Shall-Not-Be-Named/wiki/Feature-Roadmap)
 
 ***
 
