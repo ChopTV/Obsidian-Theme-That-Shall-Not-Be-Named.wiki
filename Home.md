@@ -21,6 +21,7 @@ The foundation of the color scheme for the theme is complete and available as a 
 ### Current Next Steps
 
 * Fine tuning UI elements 
+* Animation Experiments
 
 [See Roadmap](https://github.com/ChopTV/Obsidian-Theme-That-Shall-Not-Be-Named/wiki/Feature-Roadmap)
 
@@ -34,3 +35,6 @@ My current plan is to do each partial update as a snippet I can toggle on and of
 * Headings
 * Graph View
 * Fonts
+* Block Quotes
+* Checkboxes
+* Tags
