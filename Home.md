@@ -4,18 +4,6 @@ Right now there isn't a lot to document. I have a color palette picked out for t
 
 ***
 
-### Completed
-* ~~Name all of the colors~~
-* ~~Get the colors into variable form~~
-* ~~Working out which colors of the Obsidian theme to map each color to~~
-* ~~Update html color reference to reflect recent changes to the palette~~
-* ~~Customize the formatting colors for Headings~~
-* ~~Added Headings snippet~~
-* ~~Customize some of the text formatting colors - headings, bold, italics, etc.~~
-* ~~First merge of a snippet into the main obdisian.css file.~~
-* ~~New snippet to customize the color scheme of the graph view to provide higher contrast and remove what is left of the default colors.~~
-* ~~Merge Graph snippet into main obsidian.css~~
-
 The foundation of the color scheme for the theme is complete and available as a snippet. Now it's about fine tuning some things that aren't a part of the default dark theme.
 
 ### Current Next Steps
