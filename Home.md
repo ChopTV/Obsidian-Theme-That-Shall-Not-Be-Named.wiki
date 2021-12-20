@@ -6,6 +6,8 @@ Right now there isn't a lot to document. I have a color palette picked out for t
 
 The foundation of the color scheme for the theme is complete and available as a snippet. Now it's about fine tuning some things that aren't a part of the default dark theme.
 
+I have been daily driving the theme for a couple of weeks now and have begun to address a few issues I've run across while using it. It's how I will continue to modify going forward, with the exception of some animation choices I want to attempt.
+
 ### Current Next Steps
 
 * Fine tuning UI elements 
